@@ -294,7 +294,7 @@ header ul a:hover{
 .card h1{
     position: absolute;
     margin: 0;
-    bottom: 40%;
+    bottom: 30%;
     left: 5%;
     font-size: 25px;
     z-index: 1;
@@ -318,8 +318,10 @@ header ul a:hover{
     object-fit: cover;
 }
 #myimg{
+    width: 900%;
+    height: 70%;
     object-fit: cover;
-    object-position: top;
+    object-position: top ;
 }
 
 .card video{
